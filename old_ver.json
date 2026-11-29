@@ -1,93 +1,11 @@
 {
   "version": 2,
   "data": {
-    "AWS_CLI": {
-      "version": "2.42.1",
-      "gitref": "refs/tags/2.42.1",
-      "revision": "6604ee8b4abe2b0885cfe1353f3cdf137b6483e8",
-      "url": "https://github.com/aws/aws-cli/releases/tag/2.42.1"
-    },
-    "AWS_IAM_AUTH": {
-      "version": "0.7.24",
-      "gitref": "refs/tags/v0.7.24",
-      "url": "https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/tag/v0.7.24"
-    },
     "BASE": {
-      "version": "trixie-20261104-slim"
-    },
-    "CLOUD_NUKE": {
-      "version": "0.53.0",
-      "gitref": "refs/tags/v0.53.0",
-      "url": "https://github.com/gruntwork-io/cloud-nuke/releases/tag/v0.53.0"
-    },
-    "CONFD": {
-      "version": "0.16.0",
-      "gitref": "refs/tags/v0.16.0",
-      "revision": "7217b0ca0c454bcdf90fce1e86787d3f6d56e15a",
-      "url": "https://github.com/kelseyhightower/confd/releases/tag/v0.16.0"
-    },
-    "EKSCTL": {
-      "version": "0.232.0",
-      "gitref": "refs/tags/v0.232.0",
-      "revision": "f1835e4111b4050b19442d19cfa641527421e3af",
-      "url": "https://github.com/eksctl-io/eksctl/releases/tag/v0.232.0"
-    },
-    "FLUX2": {
-      "version": "2.10.1",
-      "gitref": "refs/tags/v2.10.1",
-      "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.1"
-    },
-    "HELM": {
-      "version": "4.3.2",
-      "gitref": "refs/tags/v4.3.2",
-      "revision": "da7ebd4c9c3428f94858e89260b59799e84db1bf",
-      "url": "https://github.com/helm/helm/releases/tag/v4.3.2"
-    },
-    "K9S": {
-      "version": "0.51.0",
-      "gitref": "refs/tags/v0.51.0",
-      "revision": "b016c82bbe66f0bcfbb85c3d42dc64a91d449727",
-      "url": "https://github.com/derailed/k9s/releases/tag/v0.51.0"
-    },
-    "KOMPOSE": {
-      "version": "1.38.0",
-      "gitref": "refs/tags/v1.38.0",
-      "url": "https://github.com/kubernetes/kompose/releases/tag/v1.38.0"
+      "version": "trixie-20261123-slim"
     },
     "KUBECTL": {
       "version": "1.31.0"
-    },
-    "KUBECTX": {
-      "version": "0.11.0",
-      "gitref": "refs/tags/v0.11.0",
-      "url": "https://github.com/ahmetb/kubectx/releases/tag/v0.11.0"
-    },
-    "KUBESPY": {
-      "version": "0.6.3",
-      "gitref": "refs/tags/v0.6.3",
-      "revision": "318db5007c800a5624187ef7d1b785f4dfaae554",
-      "url": "https://github.com/pulumi/kubespy/releases/tag/v0.6.3"
-    },
-    "PACKER": {
-      "version": "1.16.2",
-      "gitref": "refs/tags/v1.16.2",
-      "url": "https://github.com/hashicorp/packer/releases/tag/v1.16.2"
-    },
-    "TERRAFORM": {
-      "version": "1.17.2",
-      "gitref": "refs/tags/v1.17.2",
-      "revision": "ae094fc0ee6d4f3d2a990b40ac48a6d2dbaeb53e",
-      "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.2"
-    },
-    "TERRAFORM_DOCS": {
-      "version": "0.25.1",
-      "gitref": "refs/tags/v0.25.1",
-      "url": "https://github.com/terraform-docs/terraform-docs/releases/tag/v0.25.1"
-    },
-    "TERRAGRUNT": {
-      "version": "1.2.2",
-      "gitref": "refs/tags/v1.2.2",
-      "url": "https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.2"
     }
   }
 }

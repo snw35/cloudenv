@@ -1,7 +1,7 @@
 # Cloud environment container
 # Provides a suite of cloud tools for AWS, GCP and Kubernetes
 
-FROM debian:trixie-20261104-slim
+FROM debian:trixie-20261123-slim
 
 WORKDIR /usr/bin/
 
@@ -363,7 +363,7 @@ RUN echo "Test Layer" \
   && terragrunt -h
 
 # Version variable for published image
-ENV CLOUDENV_VERSION 2026-11-22
+ENV CLOUDENV_VERSION 2026-11-29
 ENV CLOUDENV_UPGRADE false
 
 COPY bashrc /etc/bashrc
