@@ -2,10 +2,10 @@
   "version": 2,
   "data": {
     "AWS_CLI": {
-      "version": "2.43.3",
-      "gitref": "refs/tags/2.43.3",
-      "revision": "096c6da1aec806373789196f4c5a6b366dfbd257",
-      "url": "https://github.com/aws/aws-cli/releases/tag/2.43.3"
+      "version": "2.43.7",
+      "gitref": "refs/tags/2.43.7",
+      "revision": "c20d642da37af6ddb3e43b0e77ea7fdb152de39d",
+      "url": "https://github.com/aws/aws-cli/releases/tag/2.43.7"
     },
     "AWS_IAM_AUTH": {
       "version": "0.7.25",
@@ -27,15 +27,15 @@
       "url": "https://github.com/kelseyhightower/confd/releases/tag/v0.16.0"
     },
     "EKSCTL": {
-      "version": "0.233.0",
-      "gitref": "refs/tags/v0.233.0",
-      "revision": "3ba33b3d777a8348f18708e4443e0c584bff55cf",
-      "url": "https://github.com/eksctl-io/eksctl/releases/tag/v0.233.0"
+      "version": "0.234.0",
+      "gitref": "refs/tags/v0.234.0",
+      "revision": "430fe1a3fd1e64512a3530b3a45e5613e648fe84",
+      "url": "https://github.com/eksctl-io/eksctl/releases/tag/v0.234.0"
     },
     "FLUX2": {
-      "version": "2.10.1",
-      "gitref": "refs/tags/v2.10.1",
-      "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.1"
+      "version": "2.10.2",
+      "gitref": "refs/tags/v2.10.2",
+      "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.2"
     },
     "HELM": {
       "version": "4.3.3",
