@@ -1,7 +1,7 @@
 # Cloud environment container
 # Provides a suite of cloud tools for AWS, GCP and Kubernetes
 
-FROM debian:trixie-20261123-slim
+FROM debian:trixie-20261218-slim
 
 WORKDIR /usr/bin/
 
@@ -300,10 +300,10 @@ RUN wget $AWS_CONNECT_URL/$AWS_CONNECT_FILENAME \
 
 
 # Install AWS CLI v2
-ENV AWS_CLI_VERSION 2.43.7
+ENV AWS_CLI_VERSION 2.44.5
 ENV AWS_CLI_URL https://awscli.amazonaws.com
 ENV AWS_CLI_FILENAME awscli-exe-linux-x86_64-${AWS_CLI_VERSION}.zip
-ENV AWS_CLI_SHA256 392c068dbe744158b8d78b799d45ce2cab314718a59c52ca87f1a023351260c7
+ENV AWS_CLI_SHA256 3a82acac31f98f4d89e09ac9d2ced10ec21a1092608d433f5b4949bac2688aa5
 
 RUN wget $AWS_CLI_URL/$AWS_CLI_FILENAME \
   && echo "$AWS_CLI_SHA256  ./$AWS_CLI_FILENAME" | sha256sum -c - \
@@ -363,7 +363,7 @@ RUN echo "Test Layer" \
   && terragrunt -h
 
 # Version variable for published image
-ENV CLOUDENV_VERSION 2026-12-14
+ENV CLOUDENV_VERSION 2026-12-20
 ENV CLOUDENV_UPGRADE false
 
 COPY bashrc /etc/bashrc
